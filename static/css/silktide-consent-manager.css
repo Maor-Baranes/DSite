@@ -567,3 +567,69 @@
     transform: translate(0px, 0px);
   }
 }
+
+
+/* Zarka cookie banner: compact dark styling, scoped to the consent manager only */
+#silktide-banner {
+  --primaryColor: #ffffff;
+  --backgroundColor: #111111;
+  --textColor: #e8e8e8;
+  width: 460px;
+  padding: 22px 24px;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+#silktide-banner p {
+  color: var(--textColor);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+}
+#silktide-banner a { color: #ffffff; background: transparent; }
+#silktide-banner .actions { gap: 10px; margin-top: 18px; }
+#silktide-banner .actions-row { gap: 10px; }
+#silktide-banner .st-button {
+  border-radius: 3px;
+  padding: 9px 14px;
+  font-size: 13px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+#silktide-banner .st-button--primary {
+  color: #111111;
+  background: #ffffff;
+  border-color: #ffffff;
+}
+#silktide-banner .st-button--primary:hover {
+  color: #ffffff;
+  background: #333333;
+  border-color: #777777;
+}
+#silktide-banner .st-button--secondary {
+  color: #ffffff;
+  background: transparent;
+  border-color: #666666;
+}
+#silktide-banner .st-button--secondary:hover {
+  color: #111111;
+  background: #ffffff;
+  border-color: #ffffff;
+}
+#silktide-banner .preferences {
+  color: #dddddd;
+  padding: 8px 0;
+  font-size: 13px;
+}
+@media (max-width: 599px) {
+  #silktide-banner {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    width: auto;
+    max-width: none;
+    padding: 18px;
+  }
+  #silktide-banner .actions, #silktide-banner .actions-row { gap: 8px; }
+  #silktide-banner .st-button { padding: 9px 10px; font-size: 12px; }
+}
