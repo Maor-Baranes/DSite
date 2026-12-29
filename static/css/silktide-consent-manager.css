@@ -633,3 +633,92 @@
   #silktide-banner .actions, #silktide-banner .actions-row { gap: 8px; }
   #silktide-banner .st-button { padding: 9px 10px; font-size: 12px; }
 }
+
+
+/* Final compact monochrome override */
+#silktide-wrapper #silktide-banner {
+  --primaryColor: #000000 !important;
+  --backgroundColor: #ffffff !important;
+  --textColor: #000000 !important;
+  box-sizing: border-box !important;
+  width: 280px !important;
+  max-width: calc(100vw - 24px) !important;
+  padding: 10px 12px !important;
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #000000 !important;
+  border-radius: 0 !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,.18) !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+#silktide-wrapper #silktide-banner p {
+  color: #000000 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 10px !important;
+  line-height: 1.35 !important;
+  margin: 0 !important;
+}
+#silktide-wrapper #silktide-banner a {
+  color: #000000 !important;
+  background: transparent !important;
+  font-size: inherit !important;
+}
+#silktide-wrapper #silktide-banner .actions {
+  gap: 5px !important;
+  margin-top: 8px !important;
+}
+#silktide-wrapper #silktide-banner .actions-row {
+  gap: 5px !important;
+}
+#silktide-wrapper #silktide-banner .st-button {
+  box-sizing: border-box !important;
+  padding: 5px 8px !important;
+  border: 1px solid #000000 !important;
+  border-radius: 0 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  font-weight: 600 !important;
+}
+#silktide-wrapper #silktide-banner .st-button--primary {
+  color: #ffffff !important;
+  background: #000000 !important;
+  border-color: #000000 !important;
+}
+#silktide-wrapper #silktide-banner .st-button--primary:hover {
+  color: #000000 !important;
+  background: #ffffff !important;
+}
+#silktide-wrapper #silktide-banner .st-button--secondary {
+  color: #000000 !important;
+  background: #ffffff !important;
+  border-color: #000000 !important;
+}
+#silktide-wrapper #silktide-banner .st-button--secondary:hover {
+  color: #ffffff !important;
+  background: #000000 !important;
+}
+#silktide-wrapper #silktide-banner .preferences {
+  color: #000000 !important;
+  padding: 4px 0 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 10px !important;
+}
+@media (max-width: 599px) {
+  #silktide-wrapper #silktide-banner {
+    width: 280px !important;
+    max-width: calc(100vw - 24px) !important;
+    padding: 9px 10px !important;
+    right: 12px !important;
+    bottom: 12px !important;
+    left: auto !important;
+  }
+  #silktide-wrapper #silktide-banner .actions,
+  #silktide-wrapper #silktide-banner .actions-row {
+    gap: 4px !important;
+  }
+  #silktide-wrapper #silktide-banner .st-button {
+    padding: 5px 6px !important;
+    font-size: 9px !important;
+  }
+}
